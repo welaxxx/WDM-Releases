@@ -1,1 +1,1 @@
-27653c086ba97c3350f63cff68cdbbda3f76c0581f0cc9db2b147cdff5bcb074  WDM-3.2.2-Universal.dmg
+e9e1973fac7b07a8496f17f9354cbe6a0707b53cca288f5fa8a6aa910dae475b  WDM-3.2.3-Universal.dmg
