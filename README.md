@@ -6,27 +6,27 @@ Official public release archive and SHA-256 verification repository for **WDM �
 
 ---
 
-## Latest Release: `v3.3.0` — macOS Universal (Apple Silicon & Intel)
+## Latest Release: `v3.5.0` — macOS Universal (Apple Silicon & Intel)
 
-- **Official Website Download:** https://welaxxx.com/Download/WDM-3.3.0-Universal.dmg
-- **GitHub Releases Mirror:** [`Releases → v3.3.0`](https://github.com/welaxxx/WDM-Releases/releases/tag/v3.3.0)
+- **Official Website Download:** https://welaxxx.com/Download/WDM-3.5.0-Universal.dmg
+- **GitHub Releases Mirror:** [`Releases → v3.5.0`](https://github.com/welaxxx/WDM-Releases/releases/tag/v3.5.0)
 - **Full Release Notes:** https://welaxxx.com/wdm-release-notes.html
-- **SHA-256 (`WDM-3.3.0-Universal.dmg`):**
+- **SHA-256 (`WDM-3.5.0-Universal.dmg`):**
   ```text
-  d4bf195e20061322b4488520ce85f817e5b35b59c9242cb57f1151b5e2dbfe9a
+  c658ebc49b8ae0b5032b41d86ef233ae9c77e9f4d20c101f4c51b77da4c7cf8c
   ```
 
 ### Verify Your Download (macOS Terminal)
 
 ```bash
-shasum -a 256 WDM-3.3.0-Universal.dmg
+shasum -a 256 WDM-3.5.0-Universal.dmg
 ```
 
-Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`d4bf195e20061322b4488520ce85f817e5b35b59c9242cb57f1151b5e2dbfe9a`) before mounting.
+Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`c658ebc49b8ae0b5032b41d86ef233ae9c77e9f4d20c101f4c51b77da4c7cf8c`) before mounting.
 
 ---
 
-## Browser Companion Extension (v3.3.0)
+## Browser Companion Extension (v3.5.0)
 
 - **Chrome, Edge, Brave & Chromium Browsers:** [Install from Chrome Web Store](https://chromewebstore.google.com/detail/wdm/ebonbhhlamblmfbflopmpdenoikpfibg)
 - **Safari:** Built natively into `WDM.app` (enable in Safari → Settings → Extensions)
