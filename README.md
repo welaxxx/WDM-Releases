@@ -13,7 +13,7 @@ Official public release archive and SHA-256 verification repository for **WDM â€
 - **Full Release Notes:** https://welaxxx.com/wdm-release-notes.html
 - **SHA-256 (`WDM-3.2.3-Universal.dmg`):**
   ```text
-  e9e1973fac7b07a8496f17f9354cbe6a0707b53cca288f5fa8a6aa910dae475b
+  c228e752d05c7539bcd3518164bbff25c2d28447446bd61d76e799c4d00d67e4
   ```
 
 ### Verify Your Download (macOS Terminal)
@@ -22,7 +22,7 @@ Official public release archive and SHA-256 verification repository for **WDM â€
 shasum -a 256 WDM-3.2.3-Universal.dmg
 ```
 
-Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`e9e1973fac7b07a8496f17f9354cbe6a0707b53cca288f5fa8a6aa910dae475b`) before mounting.
+Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`c228e752d05c7539bcd3518164bbff25c2d28447446bd61d76e799c4d00d67e4`) before mounting.
 
 ---
 
