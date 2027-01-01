@@ -6,39 +6,39 @@ Official public release archive and SHA-256 verification repository for **WDM �
 
 ---
 
-## Latest Release: `v3.6.0` — macOS Universal (Apple Silicon & Intel)
+## Latest Release: `v3.6.1` — macOS Universal (Apple Silicon & Intel)
 
-- **Official Website Download:** https://welaxxx.com/Download/WDM-3.6.0-Universal.dmg
-- **GitHub Releases Mirror:** [`Releases → v3.6.0`](https://github.com/welaxxx/WDM-Releases/releases/tag/v3.6.0)
+- **Official Website Download (macOS, Windows x64/ARM64 & Android):** https://welaxxx.com/wdm.html
+- **Direct macOS DMG:** https://welaxxx.com/Download/WDM-3.6.1-Universal.dmg
+- **GitHub Releases Mirror:** [`Releases → v3.6.1`](https://github.com/welaxxx/WDM-Releases/releases/tag/v3.6.1)
 - **Full Release Notes:** https://welaxxx.com/wdm-release-notes.html
-- **SHA-256 (`WDM-3.6.0-Universal.dmg`):**
+- **SHA-256 (`WDM-3.6.1-Universal.dmg`):**
   ```text
-  6b50194c009990b1de9107beb844235274712b336c9d8599beaadb43ed305e99
+  a8651a01712d57df6e9a2ebc388db688a17ca9e6ea46976000067ca22ef1367b
   ```
 
 ### Verify Your Download (macOS Terminal)
 
 ```bash
-shasum -a 256 WDM-3.6.0-Universal.dmg
+shasum -a 256 WDM-3.6.1-Universal.dmg
 ```
 
-Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`6b50194c009990b1de9107beb844235274712b336c9d8599beaadb43ed305e99`) before mounting.
+Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`a8651a01712d57df6e9a2ebc388db688a17ca9e6ea46976000067ca22ef1367b`) before mounting.
 
 ---
 
-## Browser Companion Extension (v3.6.0)
+## Browser Companion Extensions (v3.6.1)
 
 - **Chrome, Edge, Brave & Chromium Browsers:** [Install from Chrome Web Store](https://chromewebstore.google.com/detail/wdm/ebonbhhlamblmfbflopmpdenoikpfibg)
 - **Safari:** Built natively into `WDM.app` (enable in Safari → Settings → Extensions)
-- **Guides & Other Browsers:** https://welaxxx.com/wdm.html
+- **Firefox & Opera:** Store approvals coming soon — standalone v3.6.1 packages available at https://welaxxx.com/wdm.html
 
 ---
 
-## Windows (Coming Soon) & Free Android Companion Gift 🎁
+## Windows PC (x64 & ARM64) & Free Android Companion Gift 🎁
 
-- **WDM for macOS** is available today, and **WDM for Windows** is **coming soon**.
-- **Exclusive Buyer Gift:** Every customer who purchases an official **WDM macOS** (or upcoming **Windows**) licence receives **WDM for Android as a complimentary gift**!
-- To claim your Android copy, email **[info@welaxxx.com](mailto:info@welaxxx.com)** with your **licence key** and **purchase receipt/invoice**. *(WDM for Android is distributed privately to verified buyers and is not hosted publicly on GitHub).*
+- **WDM 3.6.1 for Windows PC (x64 & ARM64)** is now live at **[welaxxx.com/wdm.html](https://welaxxx.com/wdm.html)**!
+- **One Universal Licence:** A single Desktop licence activates WDM on **both macOS and Windows** — never pay twice — and includes **WDM for Android Pro FREE**! *(WDM for Android Pro is distributed exclusively via welaxxx.com and is not hosted on GitHub).*
 
 ---
 
@@ -46,4 +46,4 @@ Confirm the hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) (`6b50194c009990b1de
 
 Issues and discussions are tracked exclusively in [`welaxxx/WDM-Support`](https://github.com/welaxxx/WDM-Support).
 
-© 2026 Welaxxx Co. All rights reserved.
+© 2027 Welaxxx Co. All rights reserved.
