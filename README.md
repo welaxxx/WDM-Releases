@@ -53,6 +53,6 @@ Confirm your hash matches [`SHA256SUMS.txt`](SHA256SUMS.txt) before installing.
 
 ## Need Help or Reporting Bugs?
 
-Issues and discussions are tracked in [`welaxxx/WDM-Support`](https://github.com/welaxxx/WDM-Support) or via **[info@welaxxx.com](mailto:info@welaxxx.com)**.
+Have a comment, feature idea, or need help? Reach us anytime on **[Telegram Group](https://t.me/Welaxxxdownloadmanager)**, **[Discord Server](https://discord.gg/NrDnYZ5bqn)**, **[`welaxxx/WDM-Support`](https://github.com/welaxxx/WDM-Support)**, or **[info@welaxxx.com](mailto:info@welaxxx.com)**.
 
 © 2027 Welaxxx Co. All rights reserved.
